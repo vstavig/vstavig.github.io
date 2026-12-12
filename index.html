@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic personal website — biography, research, publications, teaching, talks and CV.">
+  <title>[Your name]</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/mathjax-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <!-- Replace [Your name] in the title and header of every HTML page. -->
+    <header class="site-header">
+      <h1>[Your name]</h1>
+      <!-- Keep this navigation the same on every page; move aria-current. -->
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="profile" tabindex="-1">
+      <div class="profile-text">
+        <!-- Replace only the bracketed placeholders with your information. -->
+        <p class="affiliation">
+          [Academic title or position]<br>
+          [Department]<br>
+          [Institution]<br>
+          [City, country]
+        </p>
+
+        <p>
+          Email: [Email address]<br>
+          Office: [Office address]
+        </p>
+
+        <section aria-labelledby="about-heading">
+          <h2 id="about-heading">About</h2>
+          <p>[Brief biography and academic interests.]</p>
+        </section>
+      </div>
+
+      <!-- Replace this SVG with your photograph and update src and alt. -->
+      <img class="profile-photo" src="assets/profile-placeholder.svg"
+           width="260" height="320" alt="Profile photograph placeholder">
+    </main>
+  </div>
+</body>
+</html>

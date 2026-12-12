@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="320" viewBox="0 0 260 320">
+  <title>Profile photograph placeholder</title>
+  <rect width="260" height="320" fill="#f6f6f6"/>
+  <text x="130" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#666">Profile photograph</text>
+  <text x="130" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#666">[Your photo]</text>
+</svg>

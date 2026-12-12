@@ -1,0 +1,14 @@
+# Local tooling and private configuration do not belong in the public site.
+.aws/
+.codex/
+.agents/
+.env
+.env.*
+.venv/
+.preview/
+.deployment/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
