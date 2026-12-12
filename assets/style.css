@@ -178,3 +178,34 @@ mjx-container[display="true"] {
     color: #000;
   }
 }
+
+.profile {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  column-gap: 2rem;
+  align-content: start;
+}
+
+.profile-photo {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: start;
+  justify-self: end;
+}
+
+.profile > b {
+  align-self: start;
+}
+
+@media (max-width: 650px) {
+  .profile {
+    display: block;
+  }
+
+  .profile-photo {
+    display: block;
+    margin-top: 1.5rem;
+    max-width: 100%;
+    height: auto;
+  }
+}
