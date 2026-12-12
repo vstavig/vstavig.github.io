@@ -3,17 +3,15 @@
 A small static website inspired by the layout of
 [Oleg Starykh's website](https://ostarykh.github.io/index.html).
 It uses plain HTML, one shared stylesheet and MathJax for equations.
-All personal and academic text is a bracketed placeholder. Publications and
-Teaching intentionally have no entries or placeholder descriptions.
+All personal and academic text is a bracketed placeholder. The home page body
+contains only a short biography and a photograph placeholder.
 
 ## Files
 
 | File | What to edit |
 | --- | --- |
-| `index.html` | Name, affiliation, contact details and short biography |
+| `index.html` | Name, short biography and photograph |
 | `research.html` | Research overview and future projects |
-| `publications.html` | Empty page, ready for publications |
-| `teaching.html` | Empty page, ready for courses |
 | `talks.html` | Talks and presentations |
 | `cv.html` | CV text or a link to your real PDF |
 | `assets/style.css` | Typography, colors, spacing and responsive layout |
@@ -36,7 +34,7 @@ The pages also open directly from disk; MathJax needs internet access.
 
 ## Make changes
 
-1. Replace `[Your name]` in the title and header of all six HTML files.
+1. Replace `[Your name]` in the title and header of all four HTML files.
 2. Replace the remaining bracketed text with your own information.
 3. Put your photograph in `assets/` (for example, `profile.jpg`). In
    `index.html`, update the image's `src`, descriptive `alt`, and `width` and
@@ -49,14 +47,14 @@ The pages also open directly from disk; MathJax needs internet access.
 
 Every HTML file contains its own header and navigation so it works without a
 template engine or JavaScript. If you change navigation, repeat the change in
-all six files. Keep `aria-current="page"` on each page's own navigation link.
+all four files. Keep `aria-current="page"` on each page's own navigation link.
 All internal links are relative, so the site also works in a subdirectory.
 
 ## Write equations
 
 [MathJax 4.0.0](https://docs.mathjax.org/en/v4.0/web/start.html) loads from
 jsDelivr on every page. It is the only external runtime dependency. Its version
-is pinned; if you update it, change the script URL in all six files together.
+is pinned; if you update it, change the script URL in all four files together.
 
 Write LaTeX directly in HTML, with one backslash per command:
 

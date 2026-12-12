@@ -54,7 +54,6 @@ h1 {
 }
 
 nav {
-  border-bottom: 1px solid #d5d5d5;
   padding-bottom: 1rem;
 }
 
@@ -105,10 +104,6 @@ p {
   grid-template-columns: minmax(0, 1fr) 16.25rem;
   gap: 3rem;
   align-items: start;
-}
-
-.profile-text section {
-  margin-top: 2rem;
 }
 
 .profile-photo {
